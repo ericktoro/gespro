@@ -1,0 +1,536 @@
+body
+{
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+
+	font-style: normal;
+    font-size: 10px !important;
+	/*background: #446C7F url(../../imagenes/background.png) repeat; */
+}
+.letra_superior {
+	font-family: normal 11px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif, bold;
+	color: #fff;
+}
+.letra_menu{
+	font-family: normal 11px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif, bold;
+	color: #FFFFFF;
+}
+.letra_ploma {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #AAAAAA;
+	font-style: normal;
+}
+
+#logo {
+	height: 105px;
+	background-image:url(../../imagenes/FONDO2.png);
+	/*background-repeat:no-repeat;*/
+	background-size: 100%;
+    
+}
+
+#footer {
+	height: 100px;
+	background-image:url(../../imagenes/FONDO2_1.png);
+	background-size: 1023px;
+}
+
+.fijafoot {
+	
+bottom:0px;
+height:130px;
+width:100%;
+left:12px;
+font: 11px/18px "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+text-align:center;
+
+}
+
+#contenido{ 
+	
+	width:97%;
+	left:8px;
+	text-align:center;
+	margin:0 auto 0 auto;
+    min-height: 500px;
+ 
+} 
+
+
+.div_ajax {
+height: 400px;
+overflow: auto;
+overflow-y : auto; 
+text-align: left;
+margin :auto;
+position:relative;
+vertical-align: top;
+z-index:10;
+
+}
+
+.div_ajaxVentana {
+height: 200px;
+overflow: auto;
+overflow-y : auto; 
+text-align: left;
+margin :auto;
+position:relative;
+vertical-align: top;
+z-index:10;
+
+}
+
+.div_ajaxVentana2 {
+height: 300px;
+overflow: auto;
+overflow-y : auto; 
+text-align: left;
+margin :auto;
+position:relative;
+vertical-align: top;
+z-index:10;
+
+}
+
+
+input.disabled, textarea, checkbox{
+	border: 1px solid #6a6a6a;
+    color : #6a6a6a;
+	border-radius: 5px;
+}
+
+/*input, textarea, select, checkbox{
+
+
+	border-radius: 5px;
+}*/
+
+#selectPeriodo { 
+  font-family: Georgia;
+  font-size: 18px;
+  color: #FFFFFF;
+  background-color:#356AA0;
+  border-color: #356AA0;
+ 
+}
+
+#selectPeriodo { 
+  font-family: Georgia;
+  font-size: 12px;
+  color: #FFFFFF;
+  background-color:#356AA0;
+  border-color: #356AA0;
+ 
+}
+
+#fondoTabla { 
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  color: #FFFFFF;
+  background-color:#356AA0;
+  border-color: #356AA0;
+ 
+}
+
+Fuente: http://www.bloogie.es/tecnologia/programacion/74-como-dar-estilo-a-un-select-con-css#ixzz1uxeSiIF1
+Under Creative Commons License: Attribution Share Alike
+
+
+#caja_filtro{
+height: 50px;
+overflow: auto;
+overflow-y : auto; 
+text-align: left;
+margin :auto;
+background-color:#FFFFFF;
+color: #356AA0;
+}
+
+#caja_informe{
+height: 500px;
+overflow: auto;
+overflow-y : auto; 
+text-align: left;
+margin :auto;
+color: #356AA0;
+}
+
+
+.boton
+{
+	/* display: inline; inline display must not be set or will hide submit buttons in IE 5x mac */
+	width:auto;      /* set width of form elements to auto-size, otherwise watch for wrap on resize */
+	margin:5px 0 0 10px; /* set margin on left of form elements rather than right of
+                              label aligns textarea better in IE */
+}		
+
+.botonBorrar
+{
+font-size:10px;
+font-family: Verdana, Arial, Helvetica, sans-serif;
+font-weight:bold;
+color:#040404;
+size:#3;
+background:#db9792;
+border: 2px outset #d7b9c9;
+border-radius: 5px;
+}		
+
+.divFloat
+{
+font-size:14px;
+font-family: Verdana, Arial, Helvetica, sans-serif;
+font-weight:bold;
+color:#040404;
+size:#3;
+background:#db9792;
+border: 2px outset #d7b9c9;
+border-radius: 5px;
+width: 200px;
+height: 15px;
+padding: 8px 10px;
+float:left;
+}			
+
+#caja_obras {
+/*font-family: Verdana, Arial, Helvetica, sans-serif;*/
+text-decoration: none;
+height: 200px;
+width: 450px;
+overflow: auto;
+overflow-y : auto; 
+text-align:left;
+
+font-size:10px;
+/*font-family: Verdana, Arial, Helvetica, sans-serif;*/
+
+color: #F0F0F6;
+background:#F0F0F6;
+}
+
+
+.error {
+	font-size:14px;
+	color:#FF0000;
+}
+
+fieldset
+{
+border: 1px solid #F0F0F6;
+border-radius: 5px;
+}
+
+legend
+{
+color: #1D607F;
+background: #F0F0F6;
+border: 1px solid #F0F0F6;
+padding: 2px 6px;
+border-radius: 5px;
+}
+
+
+
+a:focus {
+	outline: none;
+}
+#panel {
+	background: #eeecea;
+	height: 200px;
+	display: none;
+}
+.slide {
+	margin: 0;
+	padding: 0;
+	border-top: solid 4px #422410;
+	background: url(../../imagenes/btn-slide.gif) no-repeat center top;
+}
+.btn-slide {
+	background: url(../../imagenes/white-arrow.gif) no-repeat right -50px;
+	text-align: center;
+	width: 144px;
+	height: 31px;
+	padding: 10px 10px 0 0;
+	margin: 0 auto;
+	display: block;
+	font: bold 120%/100% Arial, Helvetica, sans-serif;
+	color: #fff;
+	text-decoration: none;
+}
+.active {
+	background-position: right 12px;
+}
+
+div.fixedHeaderTable {
+     position: relative;
+ }
+ div.fixedHeaderTable table {
+     width:100%;
+ }
+ div.fixedHeaderTable tbody {
+     height: 200px;
+     overflow-y: auto;
+     overflow-x: hidden;
+ }
+ div.fixedHeaderTable table th {
+     background-color:#CCCCCC;font-weight:bold
+ }
+ div.fixedHeaderTable table td {
+     background-color:#EEEEEE
+ }
+ div.fixedHeaderTable thead td, div.fixedHeaderTable thead th {
+     position:relative;
+ }
+ 
+ /* IE7 hacks */
+ div.fixedHeaderTable {
+     *position: relative;
+     *height: 200px;
+     *overflow-y: scroll;
+     *overflow-x: hidden;
+     *padding-right:16px;
+ }
+ 
+ div.fixedHeaderTable thead tr {
+     *position: relative;
+     _position: absolute;
+     *top: expression(this.offsetParent.scrollTop-2);
+     *background:none;
+     background-color:#FFFFFF
+ }
+  
+ div.fixedHeaderTable tbody {
+     *height: auto;
+     *position:absolute;
+     *top:50px;   
+ }
+
+ /* IE6 hacks */
+ div.fixedHeaderTable {
+     _width:expression(this.offsetParent.clientWidth-20);
+     _overflow: auto;
+     _overflow-y: scroll;
+     _overflow-x: hidden;
+ }
+ div.fixedHeaderTable thead tr {
+     _position: relative
+ }
+
+.paginacion a, .paginacion a:visited{
+padding: 4px;
+border: 0px solid #fb1807;
+text-decoration: none; 
+color: #1D607F;
+text-align:center;
+}
+
+
+/*  STYLO PAGINACION */
+
+v.pagination{
+padding: 2px;
+}
+.pagination ul{
+margin: 0;
+padding: 10px;
+text-align: center; /*Set to "right" to right align pagination interface*/
+font-size: 10px;
+}
+
+.pagination li{
+list-style-type: none;
+display: inline;
+padding-bottom: 0;
+padding: 1px;
+}
+
+.pagination a, .pagination a:visited{
+padding: 4px;
+border: 1px solid #fb1807;
+text-decoration: none; 
+color: #434343;
+}
+
+.pagination a:hover, .pagination a:active{
+border: 1px solid #fb1807;
+color: #434343;
+background-color: #434343;
+}
+
+.pagination a.currentpage{
+background: #C1D3EE url(../../imagenes/bg_header.jpg) repeat;
+color: #border-color:#003333; !important;
+border-color: #52b043;
+font-weight: bold;
+cursor: default;
+}
+
+.pagination a.currentpage_2{
+background: #C1D3EE url(../../imagenes/bg_header.jpg) repeat;
+color: #FFFFFF !important;
+border-color: #434343;
+font-weight: bold;
+}
+
+.pagination a.disablelink, .pagination a.disablelink:hover{
+background-color: #FFFFFF;
+cursor: default;
+color: #434343;
+border-color: #434343;
+font-weight: normal !important;
+}
+
+.pagination a.prevnext{
+
+background: #C1D3EE url(../../imagenes/bg_header.jpg) repeat;
+font-weight: bold;
+border: 1px solid #434343;
+text-decoration: none; 
+color: #FFFFFF;
+}
+	
+
+
+/*!!
+Epoch DHTML JavaScript Calendar - Version 2.0.2
+Edici�n espa�ola
+CSS Style File
+(c) 2006-2007 MeanFreePath
+Free for NON-COMMERCIAL use - see website for details and updates
+http://www.meanfreepath.com/javascript_calendar/index.html
+!!*/
+
+table.calendar {
+	font-family: Helvetica, Arial, sans-serif;
+	font-size: 0.8em;
+	border-collapse: collapse;
+	background-color: white;
+	border: solid #999999 1px;
+	background-color: white;
+	width: 215px;
+	text-align: center;
+	/*prevent user from selecting text in Mozilla & Safari - check calendar constructor for IE code)*/
+	-moz-user-select: none;
+    /*-khtml-user-select: none;*/
+}
+
+table.calendar a {
+}
+table.calendar a:hover {
+}
+table.calendar input, table.calendar select {
+	font-size: 10px;
+}
+table.calendar td, table.calendar th {
+	border: 0;
+	font-size: 10px;
+	text-align: center;
+}
+div.mainheading {
+	margin: 2px;
+}
+.closeBtn {
+	/*float: right;
+	width: 15px;
+	/*font-size: 1.5em;
+	height: 13px;
+
+	padding: 0 0 3px 0;
+	margin: 1px 8px 0 0;
+	border: solid black 1px;*/
+}
+/*all styles related to the main calendar grid*/
+table.cells {
+	border-collapse: collapse;
+	border: solid #CCCCCC 1px;
+	cursor: pointer;
+	empty-cells: show;
+	margin: 0 6px 0 6px;
+}
+/*the day headings*/
+table.cells th {
+	border: solid #CCCCCC 1px;
+	text-align: left;
+	font-weight: bold;
+	color: #0054E3;
+	width: 22px;
+}
+table.cells th.wkhead {
+	border-right: double #CCCCCC 3px;
+	cursor: default;
+	width: 22px;
+}
+/*The date cells*/
+table.cells td {
+	border: solid #CCCCCC 1px;
+	vertical-align: top;
+	text-align: left;
+	font-weight: bold;
+	height: 20px; /*IE doesn't like ems*/
+
+}
+
+table.form1{
+color: #003366;
+
+}
+
+
+table.cells td.wkhead {
+	background-color: white;
+	text-align: center;
+	border-right: double #CCCCCC 3px;
+	color: #0054E3;
+}
+table.cells td.noselect {
+	background-color: #EEEEEE;
+	color: #BBBBBB;
+	text-decoration: line-through;
+	cursor: default;
+}
+table.cells td.hlday {
+	background-color: #99FF99;
+}
+table.cells td.wkday {
+	background-color: #DDDDDD;
+}
+table.cells td.wkend {
+	background-color: #DDDDDD;
+}
+table.cells td.curdate {
+
+}
+table.cells td.cell_selected {
+	background-color: #99CCFF;
+	color: black;
+}
+table.cells td.notmnth {
+	background-color: #FFFFFF;
+	color: #CCCCCC;
+}
+table.cells td.notallowed {
+	background-color: white;
+	color: #EEEEEE;
+	font-style: italic;
+}
+table.cells td.hover {
+	background-color: #999999;
+}
+table.cells td div {
+	padding: 1px;
+	margin: 0;
+}
+
+#conten{
+    position:relative; 
+    margin-top: 40px;
+    top:-30px; 
+    left:8px; 
+    width: 98%; 
+    height: 100% !important;
+    height: 450px;
+    
+}
+
